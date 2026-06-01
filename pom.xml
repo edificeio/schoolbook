@@ -16,7 +16,7 @@
     <jacksonDatabindVersion>2.15.2</jacksonDatabindVersion>
     <entCoreVersion>6.16-SNAPSHOT</entCoreVersion>
     <modMongoVersion>4.2-SNAPSHOT</modMongoVersion>
-    <modPostgresVersion>2.2-SNAPSHOT</modPostgresVersion>
+    <modPostgresVersion>2.2-develop-b2school-SNAPSHOT</modPostgresVersion>
     <modJsonSchemaValidatorVersion>2.2-SNAPSHOT</modJsonSchemaValidatorVersion>
     <entCoreLibsVersion>6.16-SNAPSHOT</entCoreLibsVersion>
   </properties>
