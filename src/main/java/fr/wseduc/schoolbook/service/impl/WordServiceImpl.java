@@ -148,7 +148,7 @@ public class WordServiceImpl implements WordService {
 	}
 
 	private String getWordSelect(boolean includeRecipients) {
-		String query = "SELECT w.id, w.title, w.text, w.sending_date at time zone 'utc' as sending_date, w.reply, w.category, w.owner as owner_id, us.user_name as owner_name, "
+		String query = "SELECT w.id, w.title, w.text, w.sending_date as sending_date, w.reply, w.category, w.owner as owner_id, us.user_name as owner_name, "
 				+ " wur.total, wur.responses AS resp_number, wur.acks  AS ack_number, "//
 				+ " json_agg(row_to_json(row(ws.member_id, ws.action)::" + schema + "share_tuple)) as shared, " //
 				+ " array_to_json(array_agg(m_group.group_id)) as groups" //
@@ -174,7 +174,7 @@ public class WordServiceImpl implements WordService {
 			final Handler<Either<String, JsonArray>> handler) {
 		final int offset = page * pagingSize;
 
-		final String query = "SELECT w.id, w.title, w.text, w.sending_date at time zone 'utc' as sending_date, w.reply, w.category, wuo.id as owner, "
+		final String query = "SELECT w.id, w.title, w.text, w.sending_date as sending_date, w.reply, w.category, wuo.id as owner, "
 				+ "wuo.user_name as owner_name, r.responses, a.acknowledgments "
 				+ "FROM " + schema + "word AS w "
 				+ " INNER JOIN " + schema + "word_user_recipient AS wur ON wur.word_id=w.id "
