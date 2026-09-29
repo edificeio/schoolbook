@@ -14,7 +14,7 @@
   <version>3-0-java-SNAPSHOT</version>
   <properties>
     <jacksonDatabindVersion>2.15.2</jacksonDatabindVersion>
-    <entCoreVersion>6.16-SNAPSHOT</entCoreVersion>
+    <entCoreVersion>7.0-SNAPSHOT</entCoreVersion>
     <modMongoVersion>5.0-SNAPSHOT</modMongoVersion>
     <modPostgresVersion>3.0-SNAPSHOT</modPostgresVersion>
     <modJsonSchemaValidatorVersion>3.0-SNAPSHOT</modJsonSchemaValidatorVersion>
@@ -37,6 +37,12 @@
       <groupId>io.vertx</groupId>
       <artifactId>vertx-core</artifactId>
       <version>${vertxVersion}</version>
+      <scope>provided</scope>
+    </dependency>
+    <dependency>
+      <groupId>io.netty</groupId>
+      <artifactId>netty-buffer</artifactId>
+      <version>${nettyVersion}</version>
       <scope>provided</scope>
     </dependency>
     <dependency>
